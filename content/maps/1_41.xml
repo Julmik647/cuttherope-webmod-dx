@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Janky Catapult" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<candy x="197" y="71" />
+<hand x="177" y="194" segmentsCount="1" segment1Angle="-90" segment1Length="93" segment1Rotatable="true" segment2Angle="0" segment2Length="10" segment2Rotatable="true" segment3Angle="0" segment3Length="10" segment3Rotatable="true" />
+<grab x="89" y="284" length="65" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<bubble x="102" y="360" />
+<spike2 x="62" y="389" angle="90" size="1" />
+<spike2 x="96" y="404" angle="180" size="1" />
+<star x="104" y="361" />
+<star x="31" y="307" />
+<bubble x="31" y="307" />
+<target x="187" y="435" />
+<star x="279" y="367" timeout="17" />
+<bouncer1 x="287" y="440" angle="-5" size="1" />
+</layer>
+</map>

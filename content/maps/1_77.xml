@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Brake" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<candy x="282" y="313" />
+<star x="70" y="292" />
+<spike2 x="99" y="236" angle="-90" size="1" />
+<spike2 x="119" y="358" angle="-90" size="1" />
+<spike2 x="185" y="255" angle="90" size="2" />
+<spike2 x="171" y="358" angle="90" size="1" />
+<rocket x="150" y="280" angle="146" impulse="19.5" impulseFactor="0.2" time="0.25" isRotatable="false" />
+<rocket x="285" y="201" angle="45" impulse="25" impulseFactor="0.6" time="0.4" isRotatable="false" path="0,0" moveSpeed="0" rotateSpeed="65" />
+<bouncer1 x="282" y="363" angle="0" size="1" />
+<pump x="281" y="424" angle="-90" />
+<star x="216" y="50" />
+<grab x="141" y="200" length="100" wheel="false" gun="false" radius="49" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<target x="142" y="424" />
+<grab x="115" y="122" length="100" wheel="false" gun="false" radius="25" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<grab x="142" y="90" length="100" wheel="false" gun="false" radius="25" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<grab x="170" y="123" length="100" wheel="false" gun="false" radius="25" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="142" y="358" timeout="19" />
+</layer>
+</map>

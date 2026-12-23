@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Stretch Out" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<grab x="92" y="61" length="55" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<candy x="138" y="138" />
+<grab x="87" y="228" length="120" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="76" y="428" path="105,0" moveSpeed="50" />
+<grab x="185" y="61" length="55" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<spike2 x="156" y="400" angle="-15" size="1" />
+<pump x="31" y="376" angle="0" />
+<star x="226" y="111" />
+<target x="245" y="449" />
+<ants x="265" y="356" path="0,-310,-3,-312,-6,-316,-40,-320" moveSpeed="95" />
+<grab x="312" y="32" length="100" wheel="false" gun="true" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="60" y="111" />
+</layer>
+</map>

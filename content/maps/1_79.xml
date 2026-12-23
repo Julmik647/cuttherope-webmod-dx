@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Patience" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<rocket x="53" y="438" angle="-90" impulse="25" impulseFactor="0.6" time="6" isRotatable="false" />
+<bouncer1 x="169" y="445" angle="-15" size="1" />
+<star x="70" y="82" />
+<star x="40" y="82" />
+<star x="162" y="398" />
+<candy x="57" y="243" />
+<hand x="160" y="243" segmentsCount="1" segment1Length="100" segment1Angle="180" segment1Rotatable="true" />
+<target x="279" y="392" />
+</layer>
+</map>

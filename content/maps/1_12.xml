@@ -1,60 +1,21 @@
 <?xml version='1.0' encoding='utf-8'?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="320" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" twoParts="false" />
-    </layer>
-    <layer name="Objects">
-        <candy x="77" y="313" />
-        <target x="123" y="432" />
-        <star x="148" y="139" timeout="-1" />
-        <star x="257" y="351" timeout="-1" />
-        <star x="122" y="346" timeout="-1" />
-        <grab x="124" y="191" length="70" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="247" y="92" length="150" wheel="false" gun="false" radius="55" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="188" y="289" length="100" wheel="false" gun="false" radius="65" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="49" y="381" length="25" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <tutorialText x="20" y="98" locale="en" text="TUTORIAL_LVL_1_12_01" width="100" />
-        <tutorial09 x="67" y="85" locale="en" moveSpeed="100" rotateSpeed="100" />
-    </layer>
-    <layer name="Ru">
-        <tutorial09 x="68" y="64" locale="ru" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="21" y="77" locale="ru" text="TUTORIAL_LVL_1_12_01" width="100" />
-    </layer>
-    <layer name="Fr">
-        <tutorial09 x="67" y="61" locale="fr" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="20" y="74" locale="fr" text="TUTORIAL_LVL_1_12_01" width="100" />
-    </layer>
-    <layer name="De">
-        <tutorialText x="57" y="33" locale="de" text="TUTORIAL_LVL_1_12_01" width="140" />
-        <tutorial09 x="39" y="68" locale="de" moveSpeed="100" rotateSpeed="100" />
-    </layer>
-    <layer name="It">
-        <tutorial09 x="68" y="64" locale="it" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="21" y="77" locale="it" text="TUTORIAL_LVL_1_12_01" width="100" />
-    </layer>
-    <layer name="Ja">
-        <tutorial09 x="68" y="64" locale="ja" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="21" y="77" locale="ja" text="TUTORIAL_LVL_1_12_01" width="100" />
-    </layer>
-    <layer name="Es">
-        <tutorial09 x="57" y="64" locale="es" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="10" y="77" locale="es" text="TUTORIAL_LVL_1_12_01" width="100" />
-    </layer>
-    <layer name="Zh">
-        <tutorial09 x="81" y="61" locale="zh" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="31" y="77" locale="zh" text="TUTORIAL_LVL_1_12_01" width="100" />
-    </layer>
-    <layer name="Ko">
-        <tutorial09 x="68" y="64" locale="ko" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="21" y="77" locale="ko" text="TUTORIAL_LVL_1_12_01" width="100" />
-    </layer>
-    <layer name="Br">
-        <tutorial09 x="68" y="64" locale="pt_br" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="21" y="77" locale="pt_br" text="TUTORIAL_LVL_1_12_01" width="100" />
-    </layer>
-    <layer name="Nl">
-        <tutorial09 x="68" y="64" locale="nl" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="21" y="77" locale="nl" text="TUTORIAL_LVL_1_12_01" width="100" />
-    </layer>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="To make space" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<bubble x="62" y="498" />
+<candy x="62" y="495" />
+<hand x="145" y="337" segmentsCount="1" segment1Angle="180" segment1Length="90" segment1Rotatable="true" segment2Angle="0" segment2Length="10" segment2Rotatable="true" segment3Angle="0" segment3Length="10" segment3Rotatable="true" />
+<hand x="145" y="241" segmentsCount="1" segment1Angle="180" segment1Length="90" segment1Rotatable="true" segment2Angle="0" segment2Length="10" segment2Rotatable="true" segment3Angle="0" segment3Length="10" segment3Rotatable="true" />
+<hand x="146" y="139" segmentsCount="1" segment1Angle="180" segment1Length="90" segment1Rotatable="true" segment2Angle="0" segment2Length="10" segment2Rotatable="true" segment3Angle="0" segment3Length="10" segment3Rotatable="true" />
+<star x="68" y="48" timeout="5" />
+<spike2 x="234" y="48" angle="135" size="3" />
+<star x="238" y="211" timeout="10" />
+<star x="239" y="100" timeout="21" />
+<bouncer1 x="141" y="452" angle="45" size="1" />
+<bubble x="173" y="417" />
+<target x="242" y="447" />
+</layer>
 </map>

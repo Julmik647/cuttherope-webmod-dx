@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Rapid Rocket Hazardous Course" />
+<gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<candy x="276" y="92" />
+<grab x="276" y="21" length="50" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<spike2 x="211" y="100" angle="90" size="4" />
+<spike2 x="213" y="291" angle="-90" size="4" />
+<grab x="212" y="378" length="100" wheel="false" gun="true" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<rocket x="272" y="159" angle="90" impulse="19" impulseFactor="0.6" isRotatable="false" />
+<spike2 x="110" y="390" angle="90" size="4" />
+<spike2 x="111" y="202" angle="90" size="4" />
+<grab x="111" y="116" length="100" wheel="false" gun="true" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<target x="55" y="429" />
+<star x="163" y="341" path="0,-185" moveSpeed="60" />
+<star x="58" y="198" path="-1,159" moveSpeed="45" />
+<star x="266" y="221" path="2,134" moveSpeed="55" />
+<spike2 x="111" y="-10" angle="90" size="3" path="0,0" moveSpeed="0" rotateSpeed="60" />
+<spike2 x="212" y="491" angle="90" size="3" path="0,0" moveSpeed="0" rotateSpeed="-50" />
+</layer>
+</map>

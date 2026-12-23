@@ -1,18 +1,28 @@
 <?xml version='1.0' encoding='utf-8'?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="320" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" />
-    </layer>
-    <layer name="Objects">
-        <candy x="161" y="350" />
-        <target x="163" y="67" />
-        <grab x="243" y="290" length="120" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="83" y="401" length="90" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <bubble x="165" y="421" />
-        <grab x="165" y="123" length="200" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <star x="97" y="294" timeout="-1" />
-        <star x="166" y="422" timeout="-1" />
-        <star x="97" y="228" timeout="-1" />
-    </layer>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Snipe" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<bubble x="73" y="202" />
+<bubble x="260" y="104" />
+<grab x="261" y="107" length="80" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<candy x="256" y="209" />
+<grab x="167" y="70" length="100" wheel="false" gun="true" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<bubble x="69" y="320" />
+<bubble x="69" y="435" />
+<star x="260" y="49" />
+<pump x="250" y="288" angle="-90" />
+<spike2 x="71" y="357" angle="180" size="2" />
+<spike2 x="71" y="260" angle="180" size="2" />
+<star x="69" y="429" />
+<grab x="69" y="324" length="100" wheel="false" gun="false" radius="13" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<grab x="69" y="441" length="100" wheel="false" gun="false" radius="13" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<grab x="75" y="208" length="100" wheel="false" gun="false" radius="13" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<target x="74" y="37" />
+<grab x="167" y="146" length="100" wheel="false" gun="true" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<pipe x="245" y="429" angle="-90" isRotatable="true" />
+<star x="69" y="199" />
+</layer>
 </map>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="640" height="480" levelName="Dive In" />
+<gameDesign ropePhysicsSpeed="1" special="1" water="100" waterSpeed="0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<target x="530" y="66" />
+<star x="309" y="180" />
+<star x="198" y="253" path="-140,0" moveSpeed="50" />
+<rocket x="340" y="339" angle="45" impulse="25" impulseFactor="0.6" time="0.5" isRotatable="true" />
+<rocket x="266" y="274" angle="45" impulse="25" impulseFactor="0.6" time="-1" isRotatable="true" />
+<bubble x="472" y="357" />
+<grab x="472" y="427" length="100" wheel="false" gun="false" radius="25" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<spike2 x="385" y="130" angle="-105" size="3" />
+<grab x="508" y="207" length="100" wheel="false" gun="false" radius="50" moveLength="-1" moveVertical="false" moveOffset="0" spider="true" part="L" hidePath="false" />
+<bubble x="546" y="356" />
+<star x="546" y="354" timeout="28" />
+<grab x="309" y="83" length="100" wheel="false" gun="false" radius="65" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<spike2 x="400" y="290" angle="-90" size="4" />
+<spike2 x="352" y="6" angle="-105" size="2" />
+<grab x="44" y="69" length="60" wheel="false" gun="false" radius="-1" moveLength="135" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<candy x="55" y="139" />
+<bouncer1 x="62" y="360" angle="19" size="2" />
+<bouncer1 x="158" y="350" angle="19" size="2" />
+</layer>
+</map>

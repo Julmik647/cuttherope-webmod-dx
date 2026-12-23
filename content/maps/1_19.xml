@@ -1,19 +1,27 @@
 <?xml version='1.0' encoding='utf-8'?>
 <map>
+ 
     <layer name="settings">
-        <map gridSize="32" width="320" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" twoParts="false" />
+        <map gridSize="32" width="853" height="480" levelName="Parkour" />
+        <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
     </layer>
+ 
     <layer name="Objects">
-        <candy x="291" y="-9" />
-        <target x="62" y="296" />
-        <bubble x="178" y="418" />
-        <grab x="227" y="315" length="100" wheel="false" gun="false" radius="60" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
-        <spike4 x="229" y="201" angle="90" size="4" toggled="false" />
-        <grab x="63" y="161" length="100" wheel="false" gun="false" radius="60" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
-        <star x="128" y="86" timeout="-1" />
-        <spike2 x="59" y="86" angle="90" size="2" toggled="false" />
-        <star x="289" y="197" timeout="-1" />
-        <star x="63" y="243" timeout="-1" />
+        <grab x="70" y="132" length="80" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" kickable="true" kicked="false" />
+        <grab x="300" y="133" length="80" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" kickable="true" kicked="false" />
+        <candy x="187" y="288" />
+        <target x="708" y="380" />
+        <star x="81" y="65" timeout="-1" path="210,2" moveSpeed="55" />
+        <spike2 x="420" y="38" angle="90" size="4" />
+        <spike2 x="420" y="215" angle="90" size="3" />
+        <grab x="184" y="423" length="50" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" kickable="false" kicked="false" />
+        <spike2 x="420" y="399" angle="90" size="4" path="0,0" moveSpeed="0" rotateSpeed="55" />
+        <pipe x="491" y="260" angle="135" />
+        <pipe x="571" y="332" angle="-45" />
+        <grab x="684" y="204" length="50" wheel="false" gun="false" radius="50" moveLength="0" moveVertical="false" moveOffset="0" spider="true" part="100" hidePath="false" kickable="false" kicked="false" />
+        <grab x="602" y="116" length="50" wheel="false" gun="false" radius="50" moveLength="0" moveVertical="false" moveOffset="0" spider="true" part="100" hidePath="false" kickable="false" kicked="false" />
+        <star x="545" y="167" timeout="-1" />
+        <star x="631" y="265" timeout="-1" />
     </layer>
+ 
 </map>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="A Whole Bunch of Nothing" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<grab x="89" y="109" length="90" wheel="false" gun="false" kickable="true" kicked="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<candy x="96" y="218" />
+<grab x="248" y="66" length="100" wheel="false" gun="true" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<bubble x="89" y="406" />
+<star x="89" y="402" timeout="8" />
+<spike2 x="91" y="450" angle="180" size="1" />
+<pump x="32" y="218" angle="0" />
+<star x="281" y="133" />
+<spike2 x="228" y="346" angle="180" size="1" path="RW55" moveSpeed="50" rotateSpeed="-50" />
+<star x="228" y="343" />
+<target x="228" y="452" />
+</layer>
+</map>

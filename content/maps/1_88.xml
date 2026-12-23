@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Bro thinks he's a part of the squad" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<pipe x="50" y="295" angle="90" />
+<star x="42" y="206" />
+<pipe x="270" y="295" angle="180" />
+<spike2 x="95" y="422" angle="90" size="4" />
+<spike2 x="222" y="422" angle="90" size="4" />
+<target x="160" y="400" />
+<grab x="102" y="212" length="49" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<candy x="159" y="250" />
+<ghost x="160" y="340" bubble="false" bouncer="true" grab="true" radius="80" angle="0" />
+<grab x="216" y="212" length="49" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<bubble x="43" y="206" />
+<bubble x="282" y="210" />
+<star x="282" y="210" />
+<rocket x="275" y="411" angle="-90" impulse="25" impulseFactor="0.6" time="0.4" isRotatable="false" />
+<rocket x="51" y="411" angle="-90" impulse="25" impulseFactor="0.6" time="0.4" isRotatable="false" />
+<spike2 x="249" y="20" angle="0" size="4" />
+<spike2 x="62" y="20" angle="0" size="4" />
+<hand x="157" y="45" segmentsCount="1" segment1Length="115" segment1Angle="90" segment1Rotatable="true" />
+<star x="160" y="205" timeout="16" />
+</layer>
+</map>

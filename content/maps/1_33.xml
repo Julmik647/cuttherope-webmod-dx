@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Chute Roundabout" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<pipe x="268" y="247" angle="-135" isRotatable="true" />
+<pipe x="160" y="346" angle="-45" isRotatable="true" />
+<pipe x="60" y="240" angle="45" isRotatable="true" />
+<pipe x="166" y="145" angle="135" isRotatable="true" />
+<candy x="198" y="301" />
+<bubble x="240" y="441" />
+<bouncer1 x="305" y="439" angle="-90" size="1" />
+<target x="300" y="152" />
+<star x="164" y="245" timeout="13" />
+<star x="162" y="48" />
+<bouncer1 x="293" y="45" angle="-90" size="1" />
+<bouncer1 x="37" y="45" angle="90" size="1" />
+<star x="63" y="151" />
+<bouncer1 x="35" y="160" angle="75" size="1" />
+</layer>
+</map>

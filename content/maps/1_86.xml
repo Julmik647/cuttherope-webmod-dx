@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Bonk 2" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<candy x="151" y="174" />
+<bouncer1 x="152" y="219" angle="0" size="1" />
+<rocket x="152" y="108" angle="0" impulse="25" impulseFactor="0.6" time="0.3" isRotatable="true" />
+<grab x="39" y="135" length="100" wheel="false" gun="false" radius="90" moveLength="-1" moveVertical="false" moveOffset="0" spider="true" part="L" hidePath="false" />
+<star x="39" y="75" />
+<bouncer1 x="301" y="203" angle="-90" size="2" />
+<bouncer1 x="304" y="304" angle="-90" size="2" />
+<bouncer1 x="301" y="102" angle="-90" size="2" />
+<grab x="203" y="311" length="100" wheel="false" gun="false" radius="90" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<target x="205" y="414" />
+<rocket x="44" y="423" angle="-45" impulse="25" impulseFactor="0.6" time="0.5" isRotatable="false" />
+<star x="204" y="308" path="90,0,-90,0" moveSpeed="70" />
+<star x="202" y="308" path="0,90,0,-90" moveSpeed="70" />
+</layer>
+</map>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Suction Chuck" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<candy x="215" y="356" />
+<grab x="301" y="268" length="160" wheel="false" gun="false" kickable="true" kicked="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="true" part="L" hidePath="false" />
+<grab x="216" y="270" length="70" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<pipe x="148" y="356" angle="0" />
+<star x="70" y="198" path="80,0,-80,0" moveSpeed="31" />
+<bubble x="38" y="357" />
+<star x="148" y="197" path="80,0,-80,0" moveSpeed="31" />
+<star x="231" y="197" path="80,0,-80,0" moveSpeed="31" />
+<bouncer1 x="147" y="74" angle="180" size="1" />
+<bubble x="147" y="262" />
+<grab x="39" y="360" length="100" wheel="false" gun="false" radius="25" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<target x="38" y="422" />
+</layer>
+</map>

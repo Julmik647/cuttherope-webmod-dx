@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Back Door" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<grab x="138" y="100" length="100" wheel="false" gun="true" radius="0" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<grab x="45" y="99" length="70" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<candy x="43" y="191" />
+<star x="130" y="425" />
+<bubble x="127" y="428" />
+<star x="45" y="363" />
+<bubble x="126" y="315" />
+<bubble x="128" y="259" />
+<bubble x="126" y="371" />
+<bouncer1 x="189" y="287" angle="-90" size="2" />
+<bouncer1 x="188" y="387" angle="-90" size="2" />
+<bouncer1 x="156" y="199" angle="-150" size="2" />
+<ants x="-25" y="46" path="360,0" moveSpeed="90" />
+<target x="251" y="374" />
+<spike2 x="227" y="457" angle="-30" size="2" />
+<spike2 x="245" y="290" angle="-120" size="2" />
+<star x="249" y="164" />
+<grab x="305" y="152" length="100" wheel="false" gun="false" radius="25" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+</layer>
+</map>

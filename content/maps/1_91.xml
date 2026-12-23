@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+ 
+    <layer name="settings">
+        <map gridSize="32" width="320" height="480" levelName="One step at a time" />
+        <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+    </layer>
+ 
+    <layer name="Objects">
+        <rocket x="81" y="421" angle="0" impulse="25" impulseFactor="0.6" time="0.35" isRotatable="true" />
+        <target x="84" y="80" />
+        <grab x="83" y="174" length="145" wheel="false" gun="false" radius="-1" moveLength="0" moveVertical="false" moveOffset="0" spider="true" part="L" hidePath="false" kickable="false" kicked="false" />
+        <candy x="82" y="320" />
+        <rocket x="83" y="239" angle="90" impulse="25" impulseFactor="0.6" time="0.35" isRotatable="true" />
+        <rocket x="258" y="336" angle="-90" impulse="25" impulseFactor="0.6" time="0.35" isRotatable="true" />
+        <rocket x="259" y="143" angle="180" impulse="25" impulseFactor="0.6" time="0.35" isRotatable="true" />
+        <star x="163" y="354" timeout="-1" />
+        <star x="166" y="271" timeout="-1" />
+        <star x="167" y="189" timeout="-1" />
+    </layer>
+ 
+</map>

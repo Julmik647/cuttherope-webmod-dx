@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="960" levelName="Check the Weathercock" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<grab x="284" y="370" length="70" wheel="false" gun="false" radius="-1" moveLength="250" moveVertical="false" moveOffset="250" spider="false" part="L" hidePath="false" />
+<candy x="285" y="476" />
+<bouncer1 x="32" y="634" angle="0" size="2" path="0,0" moveSpeed="0" rotateSpeed="69" />
+<bouncer1 x="161" y="635" angle="0" size="2" path="0,0" moveSpeed="0" rotateSpeed="69" />
+<bouncer1 x="161" y="118" angle="0" size="1" path="0,0" moveSpeed="0" rotateSpeed="69" />
+<bouncer1 x="286" y="636" angle="0" size="2" path="0,0" moveSpeed="0" rotateSpeed="69" />
+<star x="39" y="571" />
+<star x="163" y="571" />
+<rocket x="100" y="734" angle="-90" impulse="20" impulseFactor="0.6" isRotatable="false" />
+<hand x="159" y="192" segmentsCount="1" segment1Angle="90" segment1Length="128" segment1Rotatable="true" segment2Angle="0" segment2Length="10" segment2Rotatable="true" segment3Angle="0" segment3Length="10" segment3Rotatable="true" />
+<bouncer1 x="239" y="40" angle="-160" size="2" />
+<bouncer1 x="65" y="41" angle="160" size="2" />
+<star x="218" y="734" />
+<bouncer1 x="155" y="23" angle="180" size="1" />
+<bouncer1 x="57" y="796" angle="75" size="1" />
+<bouncer1 x="77" y="863" angle="75" size="1" />
+<bouncer1 x="254" y="798" angle="-75" size="1" />
+<bouncer1 x="225" y="864" angle="-75" size="1" />
+<target x="155" y="873" />
+</layer>
+</map>

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Launch it under pressure" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<target x="36" y="341" />
+<candy x="282" y="246" />
+<spike2 x="228" y="99" angle="90" size="4" />
+<spike2 x="228" y="242" angle="90" size="2" />
+<grab x="282" y="131" length="90" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="true" part="L" hidePath="false" />
+<bouncer1 x="285" y="442" angle="-20" size="1" />
+<star x="31" y="233" />
+<star x="156" y="233" />
+<star x="284" y="35" />
+<rocket x="160" y="358" angle="-90" impulse="25" impulseFactor="0.6" time="0.45" isRotatable="false" path="130,0" moveSpeed="200" />
+<grab x="88" y="140" length="100" wheel="false" gun="false" radius="85" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<pump x="38" y="450" angle="0" />
+<bubble x="160" y="448" />
+</layer>
+</map>

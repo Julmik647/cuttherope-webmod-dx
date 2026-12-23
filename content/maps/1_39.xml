@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Hot Potato" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<pipe x="115" y="346" angle="-82" isRotatable="true" />
+<pipe x="210" y="346" angle="-8" isRotatable="true" />
+<grab x="29" y="194" length="50" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<candy x="16" y="269" />
+<bouncer1 x="224" y="465" angle="0" size="1" />
+<star x="223" y="419" />
+<target x="302" y="219" />
+<bouncer1 x="307" y="359" angle="-45" size="1" />
+<bouncer1 x="10" y="351" angle="55" size="1" />
+<star x="166" y="180" path="-180,0" moveSpeed="50" />
+<star x="318" y="180" path="-180,0" moveSpeed="50" />
+</layer>
+</map>

@@ -1,0 +1,23 @@
+<map>
+<layer name="settings">
+<map gridSize="32" width="854" height="480" levelName="Relay Race" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" />
+</layer>
+<layer name="Objects">
+<candy x="127" y="224" />
+<grab x="180" y="119" length="90" wheel="false" gun="false" kickable="false" kicked ="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<grab x="80" y="117" length="90" wheel="false" gun="false" kickable="false" kicked ="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<target x="477" y="406" />
+<star x="56" y="221" />
+<hand x="232" y="383" segmentsCount="1" segment1Angle="90" segment1Length="105" segment1Rotatable="true" segment2Angle="0" segment2Length="10" segment2Rotatable="true" segment3Angle="0" segment3Length="10" segment3Rotatable="true" />
+<hand x="335" y="271" segmentsCount="1" segment1Angle="90" segment1Length="105" segment1Rotatable="true" segment2Angle="0" segment2Length="10" segment2Rotatable="true" segment3Angle="0" segment3Length="10" segment3Rotatable="true" />
+<hand x="450" y="164" segmentsCount="1" segment1Angle="90" segment1Length="115" segment1Rotatable="true" segment2Angle="0" segment2Length="10" segment2Rotatable="true" segment3Angle="0" segment3Length="10" segment3Rotatable="true" />
+<hand x="696" y="168" segmentsCount="1" segment1Angle="90" segment1Length="125" segment1Rotatable="true" segment2Angle="0" segment2Length="10" segment2Rotatable="true" segment3Angle="0" segment3Length="10" segment3Rotatable="true" />
+<hand x="700" y="401" segmentsCount="1" segment1Angle="-90" segment1Length="105" segment1Rotatable="true" segment2Angle="0" segment2Length="10" segment2Rotatable="true" segment3Angle="0" segment3Length="10" segment3Rotatable="true" />
+<spike2 x="591" y="323" angle="180" size="3" />
+<star x="536" y="394" />
+<grab x="117" y="468" length="100" wheel="false" gun="false" kickable="false" kicked="false" radius="160" moveLength="-1" moveVertical="false" moveOffset="0" spider="true" part="L" hidePath="false" />
+<star x="440" y="272" />
+<spike2 x="574" y="250" angle="90" size="1" path="0,-225" moveSpeed="70" />
+</layer>
+</map>

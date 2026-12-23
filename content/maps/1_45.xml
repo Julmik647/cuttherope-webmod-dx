@@ -1,0 +1,23 @@
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="End of Bath Time" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" water="470" waterSpeed="20" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<spike2 x="53" y="129" angle="180" size="2" />
+<target x="280" y="77" />
+<star x="53" y="175" />
+<candy x="57" y="352" />
+<grab x="58" y="434" length="50" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<bouncer1 x="5" y="277" angle="90" size="2" />
+<bouncer1 x="6" y="377" angle="90" size="2" />
+<pump x="135" y="270" angle="180" />
+<pump x="174" y="354" angle="180" />
+<star x="111" y="350" />
+<grab x="265" y="262" length="100" wheel="false" gun="false" radius="50" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<spike2 x="235" y="444" angle="90" size="2" />
+<bubble x="280" y="420" />
+<star x="279" y="447" />
+<hidden02 x="280" y="237" angle="-99" drawing="2" />
+</layer>
+</map>

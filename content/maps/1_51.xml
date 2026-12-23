@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Sinker" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" water="240" waterSpeed="0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<target x="298" y="135" />
+<star x="27" y="138" />
+<candy x="101" y="255" />
+<grab x="167" y="32" length="100" wheel="false" gun="true" radius="0" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<grab x="309" y="52" length="100" wheel="false" gun="true" radius="0" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<grab x="23" y="57" length="100" wheel="false" gun="true" radius="0" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<spike2 x="5" y="310" angle="180" size="3" />
+<spike2 x="324" y="310" angle="180" size="3" />
+<grab x="21" y="340" length="0" wheel="false" gun="false" radius="40" moveLength="115" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="303" y="258" />
+<bubble x="31" y="264" />
+<bubble x="305" y="262" />
+<grab x="295" y="340" length="0" wheel="false" gun="false" radius="40" moveLength="115" moveVertical="false" moveOffset="115" spider="false" part="L" hidePath="false" />
+<star x="299" y="423" />
+<bouncer1 x="164" y="214" angle="0" size="1" path="0,90" moveSpeed="45" />
+<spike2 x="165" y="159" angle="180" size="2" />
+<load x="160" y="349" />
+</layer>
+</map>

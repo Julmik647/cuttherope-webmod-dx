@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Nested Strings" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<grab x="164" y="205" length="90" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<grab x="165" y="205" length="170" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<candy x="246" y="260" />
+<pump x="95" y="330" angle="-90" />
+<grab x="165" y="202" length="100" wheel="false" gun="true" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<pump x="178" y="452" angle="-75" />
+<rocket x="82" y="162" angle="-75" impulse="20" impulseFactor="0.6" isRotatable="false" />
+<star x="191" y="114" />
+<star x="214" y="27" />
+<spike2 x="6" y="396" angle="90" size="2" />
+<star x="104" y="403" />
+<target x="271" y="422" />
+</layer>
+</map>

@@ -1,20 +1,25 @@
-<?xml version='1.0' encoding='utf-8'?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="320" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" />
-    </layer>
-    <layer name="Objects">
-        <target x="259" y="432" />
-        <candy x="160" y="149" />
-        <star x="258" y="356" timeout="-1" />
-        <star x="66" y="358" timeout="-1" />
-        <star x="267" y="196" timeout="-1" />
-        <grab x="164" y="42" length="100" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="266" y="84" length="100" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="68" y="85" length="100" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="68" y="232" length="100" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="164" y="287" length="100" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="269" y="229" length="100" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-    </layer>
+<layer name="settings">
+<map gridSize="32" width="320" height="960" levelName="Ant Junction" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<ants x="274" y="164" path="-243,0,-243,200,0,200,0,400,-243,400,-243,620" moveSpeed="80" />
+<pipe x="154" y="265" angle="-90" isRotatable="true" />
+<candy x="261" y="36" />
+<rocket x="259" y="54" angle="90" impulse="20" impulseFactor="0.6" isRotatable="false" />
+<star x="243" y="272" />
+<bubble x="243" y="272" />
+<bouncer1 x="282" y="249" angle="-90" size="2" />
+<pipe x="165" y="480" angle="0" isRotatable="true" />
+<pipe x="155" y="688" angle="-90" isRotatable="true" />
+<spike2 x="207" y="749" angle="180" size="4" />
+<star x="159" y="609" />
+<spike2 x="250" y="321" angle="180" size="2" />
+<star x="242" y="477" />
+<spike2 x="158" y="200" angle="180" size="1" />
+<target x="273" y="921" />
+<grab x="90" y="872" length="100" wheel="false" gun="false" kickable="false" kicked="false" radius="59" moveLength="-1" moveVertical="false" moveOffset="0" spider="true" part="L" hidePath="false" />
+<grab x="199" y="874" length="100" wheel="false" gun="false" kickable="false" kicked="false" radius="59" moveLength="-1" moveVertical="false" moveOffset="0" spider="true" part="L" hidePath="false" />
+</layer>
 </map>

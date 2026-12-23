@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Obviously Non-obvious Level" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<spike2 x="105" y="89" angle="90" size="4" />
+<spike2 x="203" y="90" angle="90" size="4" />
+<target x="155" y="47" />
+<spike2 x="203" y="212" angle="90" size="1" />
+<spike2 x="106" y="211" angle="90" size="1" />
+<pipe x="162" y="295" angle="0" isRotatable="true" />
+<rocket x="105" y="456" angle="-65" impulse="20" impulseFactor="0.6" isRotatable="false" />
+<candy x="86" y="387" />
+<grab x="88" y="307" length="60" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="157" y="150" timeout="15" />
+<rocket x="26" y="298" angle="-90" impulse="20" impulseFactor="0.6" isRotatable="true" />
+<rocket x="297" y="295" angle="-90" impulse="20" impulseFactor="0.6" isRotatable="true" />
+<rocket x="200" y="459" angle="-65" impulse="20" impulseFactor="0.6" isRotatable="false" />
+<star x="247" y="374" />
+<star x="229" y="295" />
+</layer>
+</map>

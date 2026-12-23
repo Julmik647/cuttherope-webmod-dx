@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="960" levelName="The Deadliest Maze" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<grab x="76" y="60" length="70 " wheel="false" gun="false" kickable="true" kicked="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<grab x="256" y="65" length="70" wheel="false" gun="false" kickable="true" kicked="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<candy x="167" y="131" />
+<pump x="245" y="578" angle="180" />
+<spike2 x="293" y="487" angle="-90" size="1" />
+<spike2 x="205" y="402" angle="90" size="2" />
+<spike2 x="296" y="599" angle="-90" size="3" />
+<spike2 x="113" y="273" angle="0" size="4" />
+<spike2 x="294" y="361" angle="90" size="4" />
+<spike2 x="114" y="319" angle="-90" size="2" />
+<star x="65" y="319" />
+<spike2 x="24" y="356" angle="90" size="4" />
+<spike2 x="249" y="521" angle="180" size="2" />
+<spike2 x="160" y="443" angle="180" size="2" />
+<spike2 x="25" y="521" angle="-90" size="3" />
+<spike2 x="114" y="490" angle="-90" size="2" />
+<spike2 x="159" y="614" angle="180" size="2" />
+<spike2 x="203" y="661" angle="90" size="2" />
+<spike2 x="294" y="739" angle="90" size="3" />
+<spike2 x="114" y="756" angle="90" size="2" />
+<spike2 x="247" y="802" angle="180" size="2" />
+<star x="157" y="669" />
+<star x="155" y="486" />
+<target x="75" y="944" />
+<bubble x="79" y="880" />
+<spike2 x="23" y="681" angle="90" size="4" />
+<spike2 x="23" y="782" angle="90" size="1" />
+<grab x="90" y="781" length="100" wheel="false" gun="false" radius="65" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+</layer>
+</map>

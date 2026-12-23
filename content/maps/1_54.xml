@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Shotgun Practice" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<hand x="116" y="352" segmentsCount="1" segment1Angle="180" segment1Length="77" segment1Rotatable="true" segment2Angle="0" segment2Length="10" segment2Rotatable="true" segment3Angle="0" segment3Length="10" segment3Rotatable="true" />
+<target x="37" y="406" />
+<candy x="29" y="348" />
+<pipe x="292" y="343" angle="-90" />
+<bubble x="193" y="436" />
+<pipe x="292" y="430" angle="-90" />
+<star x="41" y="78" />
+<pipe x="190" y="260" angle="90" />
+<pipe x="292" y="255" angle="-90" />
+<hand x="245" y="100" segmentsCount="1" segment1Angle="0" segment1Length="60" segment1Rotatable="true" segment2Angle="0" segment2Length="10" segment2Rotatable="true" segment3Angle="0" segment3Length="10" segment3Rotatable="true" />
+<star x="243" y="30" />
+<star x="114" y="99" />
+<spike2 x="114" y="58" angle="180" size="1" />
+<spike2 x="204" y="202" angle="180" size="1" />
+<grab x="115" y="186" length="80" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+</layer>
+</map>

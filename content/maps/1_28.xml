@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Old Level from my drawings" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<target x="67" y="299" />
+<rocket x="63" y="396" angle="-90" impulse="18" impulseFactor="0.5" isRotatable="false" />
+<star x="132" y="391" />
+<bouncer1 x="155" y="446" angle="0" size="2" />
+<bouncer1 x="256" y="445" angle="0" size="2" />
+<bouncer1 x="36" y="249" angle="0" size="2" />
+<rocket x="286" y="305" angle="180" impulse="18" impulseFactor="0.5" isRotatable="true" />
+<rocket x="262" y="65" angle="90" impulse="18" impulseFactor="0.5" isRotatable="false" />
+<star x="262" y="122" />
+<rocket x="39" y="193" angle="45" impulse="18" impulseFactor="0.5" isRotatable="true" />
+<star x="104" y="194" />
+<bouncer1 x="51" y="136" angle="0" size="2" />
+<bouncer1 x="115" y="249" angle="0" size="1" />
+<grab x="212" y="135" length="50" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<candy x="285" y="163" />
+</layer>
+</map>

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Whip it Back" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<pipe x="107" y="196" angle="-45" />
+<grab x="214" y="191" length="50" wheel="false" gun="true" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<candy x="155" y="99" />
+<grab x="150" y="31" length="50" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="23" y="118" />
+<bouncer1 x="299" y="134" angle="-46" size="1" />
+<bouncer1 x="303" y="305" angle="-46" size="1" />
+<pipe x="102" y="357" angle="-45" />
+<grab x="215" y="356" length="50" wheel="false" gun="true" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="23" y="286" />
+<target x="215" y="433" />
+<grab x="160" y="257" length="100" wheel="false" gun="false" radius="40" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="216" y="268" />
+</layer>
+</map>

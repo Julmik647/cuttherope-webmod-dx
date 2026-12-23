@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="854" height="480" levelName="The Everything 2: Electric Boogaloo" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<bouncer1 x="280" y="246" angle="90" size="2" path="0,0" moveSpeed="0" rotateSpeed="45" />
+<pipe x="100" y="243" angle="90" isRotatable="false" />
+<grab x="111" y="443" length="60" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<candy x="110" y="365" />
+<bubble x="110" y="366" />
+<grab x="111" y="68" length="100" wheel="false" gun="false" radius="50" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="277" y="115" />
+<grab x="253" y="68" length="100" wheel="false" gun="false" radius="40" moveLength="-1" moveVertical="false" moveOffset="0" spider="true" part="L" hidePath="false" />
+<pipe x="253" y="405" angle="0" isRotatable="true" />
+<spike2 x="329" y="247" angle="90" size="4" />
+<spike2 x="329" y="64" angle="90" size="4" />
+<spike2 x="179" y="63" angle="90" size="3" />
+<bouncer1 x="404" y="463" angle="0" size="2" />
+<bubble x="519" y="403" />
+<bouncer1 x="568" y="402" angle="-90" size="1" />
+<pump x="598" y="260" angle="180" />
+<bubble x="520" y="264" />
+<ants x="419" y="197" path="200,0,215,40,280,150,290,220,410,240,370,-50,270,-70,270,-150,340,-180" moveSpeed="90" />
+<grab x="459" y="43" length="100" wheel="false" gun="true" radius="0" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="463" y="133" />
+<target x="793" y="70" />
+<star x="732" y="273" timeout="47" />
+</layer>
+</map>

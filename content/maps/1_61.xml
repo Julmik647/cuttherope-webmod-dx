@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="640" height="480" levelName="CasteG's Favourite" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<candy x="169" y="428" />
+<rocket x="162" y="427" angle="180" impulse="25" impulseFactor="0.6" time="-1" isRotatable="false" />
+<hand x="166" y="346" segmentsCount="1" segment1Length="94" segment1Angle="90" segment1Rotatable="true" />
+<star x="167" y="258" />
+<spike2 x="208" y="303" angle="90" size="3" />
+<hand x="169" y="117" segmentsCount="1" segment1Length="94" segment1Angle="91" segment1Rotatable="true" />
+<hand x="169" y="117" segmentsCount="1" segment1Length="94" segment1Angle="-91" segment1Rotatable="true" />
+<bouncer1 x="249" y="451" angle="-31" size="2" />
+<spike2 x="134" y="114" angle="90" size="1" />
+<spike2 x="211" y="113" angle="90" size="1" />
+<hand x="424" y="116" segmentsCount="1" segment1Length="94" segment1Angle="90" segment1Rotatable="true" />
+<hand x="424" y="116" segmentsCount="1" segment1Length="94" segment1Angle="-90" segment1Rotatable="true" />
+<bouncer1 x="405" y="420" angle="30" size="2" />
+<target x="495" y="419" />
+<star x="424" y="373" />
+<rocket x="501" y="321" angle="-55" impulse="25" impulseFactor="0.6" time="-1" isRotatable="false" />
+<rocket x="609" y="214" angle="180" impulse="25" impulseFactor="0.6" time="-1" isRotatable="false" />
+<star x="564" y="263" />
+<spike2 x="426" y="153" angle="180" size="1" />
+<spike2 x="424" y="82" angle="180" size="1" />
+</layer>
+</map>

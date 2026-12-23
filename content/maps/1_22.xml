@@ -1,21 +1,24 @@
 <?xml version='1.0' encoding='utf-8'?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="640" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" twoParts="false" />
-    </layer>
-    <layer name="Objects">
-        <candy x="324" y="130" />
-        <target x="320" y="413" />
-        <star x="434" y="270" timeout="-1" />
-        <star x="321" y="65" timeout="-1" />
-        <star x="209" y="269" timeout="-1" />
-        <grab x="450" y="103" length="100" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="193" y="103" length="100" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="321" y="241" length="100" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <bubble x="431" y="268" />
-        <bubble x="208" y="268" />
-        <spike1 x="348" y="345" angle="0" size="1" path="66,100," moveSpeed="30" />
-        <spike1 x="288" y="345" angle="0" size="1" path="-66,100," moveSpeed="30" />
-    </layer>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="A Handful of Tight Squeezes" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<hand x="74" y="205" segmentsCount="2" segment1Angle="-90" segment1Length="71" segment1Rotatable="true" segment2Angle="-90" segment2Length="71" segment2Rotatable="false" segment3Angle="0" segment3Length="10" segment3Rotatable="true" />
+<hand x="74" y="205" segmentsCount="2" segment1Angle="-90" segment1Length="71" segment1Rotatable="true" segment2Angle="0" segment2Length="71" segment2Rotatable="false" segment3Angle="0" segment3Length="10" segment3Rotatable="true" />
+<spike2 x="41" y="130" angle="90" size="4" />
+<spike2 x="40" y="293" angle="90" size="3" />
+<candy x="75" y="65" />
+<bubble x="221" y="413" />
+<star x="218" y="412" />
+<bouncer1 x="58" y="447" angle="40" size="1" />
+<bubble x="83" y="434" />
+<spike2 x="75" y="246" angle="180" size="1" />
+<star x="144" y="24" />
+<bubble x="157" y="418" />
+<spike2 x="159" y="480" angle="180" size="1" />
+<target x="226" y="55" />
+<star x="161" y="416" />
+</layer>
 </map>

@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Crab Movement" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<bubble x="158" y="447" />
+<candy x="160" y="447" />
+<grab x="30" y="454" length="70" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<grab x="286" y="448" length="70" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<rocket x="43" y="296" angle="45" impulse="25" impulseFactor="0.6" time="0.49" isRotatable="false" />
+<rocket x="283" y="288" angle="135" impulse="25" impulseFactor="0.6" time="0.49" isRotatable="false" />
+<rocket x="158" y="170" angle="135" impulse="25" impulseFactor="0.6" time="0.49" isRotatable="false" />
+<rocket x="161" y="86" angle="45" impulse="25" impulseFactor="0.6" time="0.49" isRotatable="false" />
+<star x="98" y="284" />
+<pump x="44" y="96" angle="90" />
+<target x="285" y="56" />
+<star x="219" y="284" />
+<bubble x="282" y="206" />
+<grab x="284" y="208" length="100" wheel="false" gun="false" radius="25" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="284" y="130" />
+</layer>
+</map>

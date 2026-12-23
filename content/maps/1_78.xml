@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Chute Dodging" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<pipe x="289" y="268" angle="-90" />
+<candy x="291" y="143" />
+<grab x="289" y="56" length="80" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="98" y="101" />
+<star x="198" y="129" />
+<rocket x="108" y="265" angle="-90" impulse="25" impulseFactor="0.6" time="0.58" isRotatable="false" />
+<rocket x="124" y="182" angle="-45" impulse="25" impulseFactor="0.6" time="0.27" isRotatable="true" />
+<target x="156" y="425" />
+<rocket x="286" y="436" angle="180" impulse="25" impulseFactor="0.6" time="0.25" isRotatable="true" />
+<pipe x="28" y="276" angle="90" />
+<bouncer1 x="157" y="331" angle="0" size="2" />
+<rocket x="28" y="436" angle="0" impulse="25" impulseFactor="0.6" time="0.25" isRotatable="true" />
+<star x="214" y="412" />
+</layer>
+</map>

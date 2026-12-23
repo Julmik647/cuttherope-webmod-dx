@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="960" levelName="To switch out rockets" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<target x="72" y="168" />
+<bouncer1 x="7" y="167" angle="90" size="2" />
+<spike2 x="6" y="67" angle="90" size="2" />
+<spike2 x="104" y="26" angle="180" size="4" />
+<spike2 x="270" y="27" angle="180" size="3" />
+<spike2 x="186" y="122" angle="180" size="3" />
+<spike2 x="126" y="176" angle="90" size="2" />
+<pipe x="291" y="172" angle="-90" />
+<spike2 x="289" y="225" angle="180" size="2" />
+<pipe x="289" y="73" angle="180" />
+<pipe x="182" y="180" angle="90" />
+<rocket x="180" y="867" angle="-90" impulse="25" impulseFactor="0.6" time="2.2" isRotatable="false" />
+<grab x="220" y="511" length="61" wheel="false" gun="false" kickable="true" kicked="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" part="L" hidePath="false" />
+<rocket x="305" y="501" angle="-90" impulse="25" impulseFactor="0.6" time="-1" isRotatable="false" />
+<candy x="304" y="503" />
+<star x="36" y="601" path="RW50" moveSpeed="50" />
+<star x="60" y="346" path="RW30" moveSpeed="50" />
+<spike2 x="55" y="229" angle="180" size="3" />
+<star x="289" y="308" path="RC40" moveSpeed="50" />
+</layer>
+</map>

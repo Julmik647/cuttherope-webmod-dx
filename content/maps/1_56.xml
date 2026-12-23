@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Tri-Bounce" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<grab x="24" y="35" length="55" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<candy x="25" y="105" />
+<bouncer1 x="19" y="173" angle="30" size="1" />
+<bouncer1 x="237" y="266" angle="-21" size="1" />
+<spike2 x="297" y="266" angle="0" size="1" />
+<bouncer1 x="107" y="411" angle="44" size="1" />
+<target x="33" y="410" />
+<pump x="39" y="286" angle="81" />
+<grab x="234" y="132" length="100" wheel="false" gun="true" radius="0" moveLength="-1" moveVertical="false" moveOffset="0" spider="true" part="L" hidePath="false" />
+<star x="302" y="208" />
+<star x="124" y="111" path="RC40" moveSpeed="50" />
+<star x="289" y="398" path="RW39" moveSpeed="51" />
+<rocket x="290" y="397" angle="180" impulse="12" impulseFactor="0.3" isRotatable="false" />
+</layer>
+</map>

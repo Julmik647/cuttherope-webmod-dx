@@ -1,21 +1,23 @@
 <?xml version='1.0' encoding='utf-8'?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="320" height="960" />
-        <gameDesign ropePhysicsSpeed="1.0" twoParts="false" />
-    </layer>
-    <layer name="Objects">
-        <candy x="161" y="842" />
-        <target x="162" y="66" />
-        <star x="161" y="131" timeout="-1" />
-        <star x="160" y="303" timeout="-1" />
-        <star x="160" y="562" timeout="-1" />
-        <grab x="162" y="751" length="50" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <bubble x="161" y="906" />
-        <grab x="84" y="704" length="100" wheel="false" gun="false" radius="75" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="237" y="575" length="100" wheel="false" gun="false" radius="75" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="237" y="321" length="100" wheel="false" gun="false" radius="75" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="93" y="448" length="100" wheel="false" gun="false" radius="75" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="98" y="195" length="70" wheel="false" gun="false" radius="75" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-    </layer>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Swing Castle" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<grab x="160" y="55" length="100" wheel="false" gun="true" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="true" part="L" hidePath="false" />
+<candy x="255" y="190" />
+<grab x="162" y="125" length="100" wheel="false" gun="true" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="162" y="220" />
+<pipe x="263" y="430" angle="-90" isRotatable="true" />
+<bouncer1 x="52" y="432" angle="80" size="1" />
+<star x="96" y="433" />
+<pipe x="162" y="426" angle="0" isRotatable="true" />
+<grab x="161" y="177" length="73 " wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<bubble x="262" y="345" />
+<target x="76" y="51" />
+<rocket x="256" y="68" angle="180" impulse="30" impulseFactor="0.7" isRotatable="true" />
+<rocket x="75" y="152" angle="-90" impulse="30" impulseFactor="0.7" isRotatable="false" />
+<star x="75" y="151" />
+</layer>
 </map>

@@ -1,21 +1,21 @@
 <?xml version='1.0' encoding='utf-8'?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="320" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" />
-    </layer>
-    <layer name="Objects">
-        <candy x="164" y="146" />
-        <target x="271" y="428" />
-        <grab x="67" y="46" length="105" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="260" y="45" length="105" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="258" y="149" length="145" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="67" y="229" length="165" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="259" y="230" length="165" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <spike1 x="268" y="384" angle="0" size="1" />
-        <spike1 x="159" y="241" angle="90" size="1" />
-        <star x="257" y="183" timeout="-1" />
-        <star x="256" y="335" timeout="-1" />
-        <star x="161" y="419" timeout="-1" />
-    </layer>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Bamboo Boom" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<pipe x="69" y="277" angle="-45" isRotatable="true" />
+<bouncer1 x="168" y="78" angle="-135" size="2" />
+<star x="155" y="131" />
+<bubble x="89" y="383" />
+<candy x="90" y="382" />
+<grab x="92" y="458" length="40" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<grab x="75" y="97" length="100" wheel="false" gun="false" radius="55" moveLength="-1" moveVertical="false" moveOffset="0" spider="true" part="L" hidePath="false" />
+<spike2 x="75" y="40" angle="180" size="2" />
+<grab x="202" y="318" length="100" wheel="false" gun="true" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="253" y="202" path="RW25" moveSpeed="60" />
+<target x="199" y="450" />
+<star x="236" y="190" path="RC24" moveSpeed="50" />
+</layer>
 </map>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Not Enough Space" />
+<gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" water="220" waterSpeed="0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<candy x="47" y="248" />
+<spike2 x="267" y="101" size="1" angle="0" path="0,0" moveSpeed="0" rotateSpeed="130" />
+<hand x="267" y="251" segmentsCount="2" segment1Length="150" segment1Angle="180" segment1Rotatable="true" segment2Length="69" segment2Angle="180" segment2Rotatable="true" />
+<spike2 x="115" y="156" angle="180" size="1" />
+<rocket x="192" y="247" angle="0" impulse="20" impulseFactor="0.6" isRotatable="false" />
+<star x="115" y="317" />
+<spike2 x="306" y="86" angle="-90" size="4" />
+<spike2 x="306" y="275" angle="90" size="4" />
+<spike2 x="305" y="467" angle="90" size="4" />
+<load x="268" y="322" />
+<grab x="268" y="442" length="100" wheel="false" gun="false" radius="25" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="269" y="392" />
+<star x="117" y="426" />
+<spike2 x="117" y="376" angle="180" size="1" />
+<ants x="192" y="315" radius="100" path="6,65,-2,101,-28,117,-115,115,-145,96,-142,-264,-115,-285,-76,-285" moveSpeed="100" />
+<target x="117" y="90" />
+</layer>
+</map>

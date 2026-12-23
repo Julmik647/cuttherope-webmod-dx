@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Diving Tool" />
+<gameDesign ropePhysicsSpeed="1" water="289" waterSpeed="0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<pump x="93" y="131" angle="90" />
+<candy x="95" y="195" />
+<spike2 x="203" y="378" angle="180" size="3" />
+<target x="203" y="312" />
+<ants x="89" y="372" path="0,40,200,40,200,-170,30,-170" moveSpeed="99" />
+<spike2 x="264" y="316" angle="90" size="2" />
+<spike2 x="141" y="320" angle="90" size="2" />
+<bouncer1 x="29" y="237" angle="15" size="1" path="80,0" moveSpeed="50" />
+<pump x="95" y="247" angle="90" />
+<grab x="164" y="121" length="100" wheel="false" gun="false" kickable="true" kicked="false" radius="40" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="24" y="302" />
+<star x="164" y="163" />
+<star x="295" y="418" />
+</layer>
+</map>

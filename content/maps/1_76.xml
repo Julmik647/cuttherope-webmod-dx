@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Burnout" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<candy x="35" y="154" />
+<grab x="36" y="71" length="90" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="100" y="242" />
+<star x="80" y="314" />
+<star x="120" y="172" />
+<target x="276" y="200" />
+<rocket x="33" y="424" angle="-75" impulse="25" impulseFactor="0.6" time="0.82" isRotatable="false" />
+<tutorialText x="135" y="304" locale="en" text="Some rockets will run out of fuel after a short time of flight." width="160" />
+<tutorial09 x="115" y="324" locale="en" moveSpeed="100" rotateSpeed="100" />
+</layer>
+</map>

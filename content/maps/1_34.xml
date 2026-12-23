@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Check under the ledge" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<grab x="101" y="215" length="60" wheel="false" gun="false" kickable="true" kicked="true" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<candy x="101" y="118" />
+<pump x="44" y="66" angle="45" />
+<bouncer1 x="48" y="178" angle="0" size="2" />
+<bouncer1 x="151" y="176" angle="0" size="2" />
+<star x="112" y="214" />
+<spike2 x="301" y="126" angle="90" size="2" />
+<pipe x="248" y="358" angle="-90" isRotatable="true" />
+<bouncer1 x="248" y="479" angle="0" size="2" />
+<star x="34" y="127" />
+<star x="252" y="434" />
+<target x="55" y="415" />
+</layer>
+</map>

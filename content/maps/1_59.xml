@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Oneway to Victory" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<bouncer1 x="383" y="395" angle="0" size="1" path="-434,0,-434,-434,0,-434" moveSpeed="50" />
+<bouncer1 x="-51" y="395" angle="0" size="1" path="0,-434,434,-434,434,0" moveSpeed="50" />
+<bouncer1 x="383" y="829" angle="0" size="1" path="0,-434,-434,-434,-434,0" moveSpeed="50" />
+<bouncer1 x="-51" y="829" angle="0" size="1" path="434,0,434,-434,0,-434" moveSpeed="50" />
+<pipe x="294" y="217" angle="-173" />
+<grab x="246" y="135" length="100" wheel="false" gun="false" radius="35" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="295" y="145" />
+<target x="33" y="325" />
+<pump x="118" y="448" angle="-90" />
+<bubble x="107" y="225" />
+<bubble x="34" y="225" />
+<ants x="-56" y="42" path="390,0" moveSpeed="90" />
+<candy x="39" y="162" />
+<star x="199" y="145" />
+<grab x="199" y="260" length="100" wheel="false" gun="false" radius="25" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="107" y="225" />
+<pump x="289" y="341" angle="180" />
+<spike2 x="167" y="200" angle="90" size="4" />
+<spike2 x="67" y="240" angle="90" size="2" />
+<grab x="72" y="70" length="70" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+</layer>
+</map>

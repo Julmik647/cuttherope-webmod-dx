@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Ropegun Staircase" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<grab x="160" y="28" length="390" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<candy x="54" y="401" />
+<pump x="279" y="464" angle="-90" />
+<grab x="159" y="36" length="100" wheel="false" gun="true" radius="0" moveLength="-1" moveVertical="false" moveOffset="0" spider="true" part="L" hidePath="false" />
+<pump x="53" y="330" angle="-90" />
+<pump x="278" y="180" angle="-90" />
+<star x="277" y="49" />
+<grab x="159" y="96" length="100" wheel="false" gun="true" radius="0" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<target x="56" y="57" />
+<star x="273" y="294" timeout="7" />
+<star x="50" y="135" timeout="16" />
+</layer>
+</map>

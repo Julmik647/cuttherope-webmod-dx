@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Priorities" />
+<gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" water="380" waterSpeed="20" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<candy x="55" y="312" />
+<grab x="53" y="416" length="100" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<grab x="155" y="316" length="90" wheel="false" gun="false" radius="-1" moveLength="120" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<spike2 x="160" y="274" angle="180" size="2" />
+<spike2 x="201" y="211" angle="90" size="2" />
+<pump x="253" y="225" angle="180" />
+<spike2 x="275" y="347" angle="180" size="3" />
+<star x="151" y="373" />
+<star x="156" y="222" />
+<bubble x="274" y="314" />
+<spike2 x="98" y="169" angle="180" size="4" />
+<star x="158" y="126" />
+<target x="69" y="100" />
+<grab x="158" y="30" length="100" wheel="false" gun="true" radius="0" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+</layer>
+</map>

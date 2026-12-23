@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Delicious Gear" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<hand x="115" y="228" segmentsCount="2" segment1Angle="-90" segment1Length="69" segment1Rotatable="true" segment2Angle="0" segment2Length="69" segment2Rotatable="true" segment3Angle="0" segment3Length="10" segment3Rotatable="true" />
+<bouncer1 x="263" y="178" angle="-67" size="1" />
+<candy x="251" y="108" />
+<grab x="254" y="32" length="50" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="54" y="368" />
+<bubble x="116" y="436" />
+<spike2 x="154" y="90" angle="90" size="1" />
+<spike2 x="154" y="239" angle="90" size="1" />
+<bouncer1 x="184" y="480" angle="17" size="1" />
+<bubble x="192" y="434" />
+<bouncer1 x="119" y="480" angle="-17" size="1" />
+<star x="262" y="234" />
+<target x="256" y="449" />
+<star x="119" y="88" />
+<spike2 x="151" y="357" angle="90" size="4" />
+</layer>
+</map>

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="960" levelName="Statis Chambers" />
+<gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<candy x="164" y="197" />
+<target x="257" y="178" />
+<grab x="164" y="75" length="100" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<pipe x="161" y="404" angle="180" />
+<pipe x="68" y="293" angle="0" />
+<pipe x="165" y="297" angle="90" />
+<pipe x="62" y="400" angle="-90" />
+<star x="64" y="232" />
+<spike2 x="64" y="201" angle="180" size="1" />
+<spike2 x="281" y="353" angle="180" size="3" />
+<pipe x="262" y="290" angle="-90" />
+<spike2 x="168" y="454" angle="180" size="2" />
+<pipe x="60" y="504" angle="0" />
+<pipe x="261" y="434" angle="-90" />
+<spike2 x="207" y="557" angle="90" size="4" />
+<pipe x="158" y="607" angle="180" />
+<star x="166" y="772" />
+<star x="60" y="688" />
+<pipe x="255" y="699" angle="180" />
+<pipe x="56" y="606" angle="-90" />
+<pipe x="161" y="504" angle="90" />
+<spike2 x="163" y="646" angle="180" size="2" />
+<pipe x="163" y="701" angle="90" />
+<spike2 x="115" y="733" angle="90" size="3" />
+<bouncer1 x="165" y="813" angle="0" size="2" />
+<rocket x="66" y="876" group="0" angle="-90" impulse="18" impulseFactor="0.6" isRotatable="false" />
+<rocket x="238" y="881" group="0" angle="180" impulse="18" impulseFactor="0.6" isRotatable="false" />
+</layer>
+</map>

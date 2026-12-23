@@ -1,19 +1,23 @@
 <?xml version='1.0' encoding='utf-8'?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="640" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" twoParts="false" />
-    </layer>
-    <layer name="Objects">
-        <candy x="402" y="351" />
-        <target x="234" y="61" />
-        <bubble x="247" y="410" />
-        <grab x="330" y="128" length="210" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
-        <grab x="224" y="126" length="275" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
-        <bubble x="325" y="418" />
-        <bubble x="403" y="412" />
-        <star x="404" y="287" timeout="-1" />
-        <star x="235" y="193" timeout="-1" />
-        <star x="326" y="418" timeout="-1" />
-    </layer>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Sink Faster!" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" water="350" waterSpeed="20" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<pump x="299" y="278" angle="180" />
+<pump x="28" y="279" angle="0" />
+<pump x="158" y="276" angle="-90" />
+<candy x="164" y="140" />
+<bouncer1 x="44" y="197" angle="90" size="2" />
+<bouncer1 x="44" y="97" angle="90" size="2" />
+<bouncer1 x="270" y="201" angle="-90" size="2" />
+<bouncer1 x="270" y="99" angle="-90" size="2" />
+<star x="220" y="277" timeout="5" />
+<star x="100" y="279" />
+<rocket x="159" y="62" angle="90" impulse="20" impulseFactor="0.6" isRotatable="true" />
+<target x="162" y="461" />
+<star x="266" y="414" />
+<grab x="28" y="352" length="100" wheel="false" gun="false" radius="30" moveLength="270" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+</layer>
 </map>

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Ant Subway" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<pipe x="247" y="349" angle="180" isRotatable="true" />
+<pipe x="146" y="243" angle="180" isRotatable="true" />
+<pipe x="248" y="135" angle="180" isRotatable="true" />
+<grab x="254" y="2" length="100" wheel="false" gun="false" radius="20" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="205" y="241" />
+<star x="254" y="44" timeout="17" />
+<bubble x="253" y="453" />
+<candy x="198" y="438" />
+<grab x="250" y="395" length="10" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<grab x="141" y="486" length="10" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<pipe x="30" y="139" angle="180" isRotatable="true" />
+<target x="53" y="432" />
+<star x="254" y="463" timeout="29" />
+<ants x="183" y="348" path="-30,0,-32,-3,-35,-70" moveSpeed="90" />
+<ants x="254" y="199" path="0,95" moveSpeed="90" />
+<ants x="97" y="136" path="95,0" moveSpeed="90" />
+<ants x="69" y="243" path="-29,0,-29,-70" moveSpeed="90" />
+</layer>
+</map>

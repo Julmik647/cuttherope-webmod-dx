@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Rocket Steering Course" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<bubble x="36" y="376" />
+<candy x="35" y="320" />
+<grab x="288" y="338" length="220" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="true" part="L" hidePath="false" />
+<rocket x="35" y="450" angle="-90" impulse="20" impulseFactor="0.6" isRotatable="false" />
+<grab x="42" y="257" length="45" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<target x="38" y="46" />
+<spike2 x="83" y="60" angle="90" size="3" />
+<rocket x="104" y="379" angle="-90" impulse="20" impulseFactor="0.6" isRotatable="true" />
+<rocket x="205" y="378" angle="-90" impulse="20" impulseFactor="0.6" isRotatable="true" />
+<rocket x="309" y="384" angle="-90" impulse="20" impulseFactor="0.6" isRotatable="true" />
+<star x="255" y="389" />
+<star x="152" y="389" />
+<spike2 x="273" y="149" angle="180" size="3" />
+<spike2 x="274" y="66" angle="180" size="3" />
+<star x="235" y="106" />
+<rocket x="293" y="96" angle="180" impulse="20" impulseFactor="0.6" isRotatable="false" />
+</layer>
+</map>

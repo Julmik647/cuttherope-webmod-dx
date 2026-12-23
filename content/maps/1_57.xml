@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Paper Clip" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<ants x="220" y="283" path="150,0,150,-130,17,-130" moveSpeed="70" />
+<ants x="100" y="284" path="-150,0,-150,-130,-17,-130" moveSpeed="70" />
+<pump x="60" y="229" angle="0" />
+<pipe x="280" y="225" angle="-90" />
+<grab x="64" y="37" length="68" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<grab x="270" y="39" length="68" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<candy x="164" y="66" />
+<star x="301" y="374" />
+<bubble x="301" y="374" />
+<bubble x="23" y="371" />
+<star x="23" y="371" />
+<target x="160" y="445" />
+<grab x="163" y="380" length="100" wheel="false" gun="false" radius="40" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="53" y="118" />
+<spike2 x="300" y="474" angle="180" size="1" path="0,-90" moveSpeed="50" />
+<spike2 x="30" y="387" angle="180" size="1" path="0,90" moveSpeed="50" />
+</layer>
+</map>

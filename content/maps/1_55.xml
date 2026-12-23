@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="960" levelName="The Trapeze of Doom and Despair" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<candy x="149" y="808" />
+<bouncer1 x="48" y="849" angle="0" size="1" />
+<bouncer1 x="-17" y="851" angle="0" size="1" />
+<bouncer1 x="114" y="849" angle="0" size="1" />
+<bouncer1 x="182" y="849" angle="0" size="1" />
+<bouncer1 x="250" y="849" angle="0" size="1" />
+<bouncer1 x="318" y="849" angle="0" size="1" />
+<grab x="149" y="901" length="67" wheel="false" gun="false" kickable="true" kicked="true" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<pump x="80" y="899" angle="0" />
+<star x="25" y="799" />
+<bubble x="291" y="800" />
+<spike2 x="25" y="633" angle="180" size="4" />
+<spike2 x="333" y="636" angle="180" size="3" />
+<spike2 x="147" y="634" angle="0" size="2" />
+<bouncer1 x="230" y="385" angle="180" size="1" />
+<pump x="292" y="434" angle="180" />
+<star x="164" y="591" />
+<bubble x="96" y="580" />
+<pump x="99" y="438" angle="0" />
+<target x="233" y="300" />
+<star x="299" y="319" />
+<bouncer1 x="-7" y="73" angle="180" size="1" />
+<bouncer1 x="263" y="72" angle="180" size="1" />
+<bouncer1 x="195" y="71" angle="180" size="1" />
+<bouncer1 x="127" y="72" angle="180" size="1" />
+<bouncer1 x="60" y="71" angle="180" size="1" />
+<bouncer1 x="331" y="73" angle="180" size="1" />
+<spike2 x="320" y="144" angle="180" size="2" path="-340,0" moveSpeed="49" />
+<spike2 x="395" y="189" angle="-120" size="2" path="-340,0" moveSpeed="49" />
+<spike2 x="242" y="187" angle="120" size="2" path="-340,0" moveSpeed="49" />
+<spike2 x="322" y="229" angle="180" size="4" path="-340,0" moveSpeed="49" />
+<spike2 x="316" y="381" angle="180" size="2" />
+<pump x="23" y="121" angle="0" />
+<pump x="169" y="121" angle="0" />
+</layer>
+</map>

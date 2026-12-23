@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Mecha Feeder 8000" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<hand x="163" y="257" segmentsCount="3" segment1Angle="180" segment1Length="48" segment1Rotatable="true" segment2Angle="180" segment2Length="48" segment2Rotatable="false" segment3Angle="180" segment3Length="48" segment3Rotatable="false" />
+<hand x="163" y="257" segmentsCount="2" segment1Angle="180" segment1Length="48" segment1Rotatable="true" segment2Angle="-90" segment2Length="48" segment2Rotatable="false" segment3Angle="0" segment3Length="10" segment3Rotatable="true" />
+<hand x="163" y="257" segmentsCount="3" segment1Angle="180" segment1Length="48" segment1Rotatable="true" segment2Angle="180" segment2Length="48" segment2Rotatable="false" segment3Angle="90" segment3Length="48" segment3Rotatable="false" />
+<bubble x="222" y="397" />
+<star x="221" y="457" />
+<bouncer1 x="123" y="467" angle="0" size="1" />
+<target x="42" y="56" />
+<bubble x="163" y="200" />
+<star x="164" y="44" />
+<bouncer1 x="163" y="261" angle="0" size="1" />
+<bubble x="30" y="423" />
+<star x="295" y="426" />
+<bubble x="295" y="426" />
+<candy x="75" y="300" />
+</layer>
+</map>

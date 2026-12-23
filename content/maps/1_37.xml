@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Attempt 2" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" water="420" waterSpeed="0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<spike2 x="133" y="142" angle="90" size="1" />
+<spike2 x="130" y="278" angle="90" size="1" />
+<pump x="35" y="187" angle="30" />
+<spike2 x="29" y="279" angle="90" size="1" path="90,0" moveSpeed="79" />
+<spike2 x="29" y="143" angle="90" size="1" path="90,0" moveSpeed="79" />
+<bouncer1 x="186" y="186" angle="180" size="2" />
+<load x="259" y="243" />
+<bouncer1 x="271" y="184" angle="180" size="1" />
+<target x="242" y="63" />
+<bouncer1 x="183" y="346" angle="180" size="2" />
+<bouncer1 x="87" y="463" angle="180" size="1" />
+<pump x="300" y="422" angle="-175" />
+<pump x="42" y="63" angle="0" />
+<bubble x="184" y="398" />
+<candy x="84" y="415" />
+<load x="84" y="412" />
+<star x="174" y="80" />
+<star x="143" y="79" />
+<star x="158" y="54" />
+</layer>
+</map>

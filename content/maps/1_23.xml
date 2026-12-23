@@ -1,23 +1,18 @@
 <?xml version='1.0' encoding='utf-8'?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="320" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" twoParts="false" />
-    </layer>
-    <layer name="Objects">
-        <candy x="162" y="151" />
-        <target x="165" y="46" />
-        <star x="164" y="419" timeout="-1" />
-        <star x="64" y="358" timeout="-1" />
-        <star x="162" y="256" timeout="-1" />
-        <spike4 x="228" y="193" angle="90" size="4" />
-        <spike4 x="91" y="194" angle="90" size="4" />
-        <grab x="295" y="108" length="115" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="31" y="108" length="115" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="28" y="189" length="150" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="295" y="189" length="150" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="292" y="268" length="190" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="29" y="267" length="190" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <bubble x="162" y="420" />
-    </layer>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Powerful Vehicle" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<candy x="256" y="194" />
+<grab x="253" y="37" length="120" wheel="false" gun="false" kickable="false" kicked="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="true" part="L" hidePath="false" />
+<spike2 x="176" y="248" angle="180" size="1" path="150,0" moveSpeed="60" />
+<rocket x="254" y="422" angle="0" impulse="17" impulseFactor="0.6" isRotatable="true" />
+<grab x="69" y="227" length="100" wheel="false" gun="false" kickable="true" kicked="false" radius="45" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="63" y="428" path="RW25" moveSpeed="50" />
+<target x="159" y="51" />
+<star x="97" y="430" path="RC35" moveSpeed="60" />
+<star x="83" y="395" path="RW30" moveSpeed="40" />
+</layer>
 </map>

@@ -1,20 +1,23 @@
 <?xml version='1.0' encoding='utf-8'?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="640" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" twoParts="false" />
-    </layer>
-    <layer name="Objects">
-        <target x="450" y="395" />
-        <candy x="246" y="183" />
-        <spike3 x="305" y="374" angle="90" size="3" />
-        <spike2 x="452" y="195" angle="90" size="2" />
-        <grab x="183" y="67" length="100" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="187" y="244" length="180" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="459" y="68" length="320" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="323" y="70" length="110" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <star x="362" y="338" timeout="-1" />
-        <star x="415" y="221" timeout="-1" />
-        <star x="307" y="218" timeout="-1" />
-    </layer>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Firework Survival" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" water="300" waterSpeed="40" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<bouncer1 x="96" y="135" angle="90" size="2" />
+<bouncer1 x="98" y="236" angle="90" size="2" />
+<rocket x="184" y="101" angle="165" impulse="20" impulseFactor="0.6" isRotatable="false" />
+<candy x="189" y="100" />
+<pump x="147" y="305" angle="-90" />
+<pump x="150" y="440" angle="-90" />
+<bouncer1 x="98" y="337" angle="90" size="2" />
+<star x="151" y="372" timeout="10" />
+<target x="71" y="435" />
+<spike2 x="1046" y="219" angle="90" size="2" path="-1500,0" moveSpeed="50" />
+<spike2 x="766" y="219" angle="90" size="2" path="-1500,0" moveSpeed="50" />
+<star x="836" y="208" path="-1500,0" moveSpeed="50" timeout="20" />
+<star x="976" y="215" path="-1500,0" moveSpeed="50" timeout="20" />
+<spike2 x="906" y="218" angle="90" size="2" path="-1500,0" moveSpeed="50" />
+</layer>
 </map>

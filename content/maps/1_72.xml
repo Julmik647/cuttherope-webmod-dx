@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+ 
+    <layer name="settings">
+        <map gridSize="32" width="320" height="480" levelName="A Snail in its (Un)natural Habitat" />
+        <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+    </layer>
+ 
+    <layer name="Objects">
+        <grab x="53" y="285" length="40" wheel="false" gun="false" radius="-1" moveLength="0" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+        <candy x="54" y="334" />
+        <grab x="158" y="308" length="90" wheel="false" gun="false" radius="-1" moveLength="0" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+        <rocket x="158" y="461" angle="180" impulse="18" impulseFactor="0.6" isRotatable="false" />
+        <pump x="246" y="410" angle="-75" />
+        <spike2 x="232" y="216" angle="135" size="2" />
+        <spike2 x="195" y="312" angle="90" size="2" />
+        <spike2 x="328" y="185" angle="180" size="2" />
+        <load x="259" y="270" />
+        <star x="98" y="229" timeout="-1" />
+        <star x="75" y="243" timeout="-1" />
+        <star x="64" y="263" timeout="-1" />
+        <target x="222" y="57" />
+    </layer>
+ 
+</map>

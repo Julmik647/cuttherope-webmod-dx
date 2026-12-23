@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Modified old drawing" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" water="99" waterSpeed="0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<star x="178" y="308" timeout="10" />
+<ants x="270" y="361" path="-228,0,-230,-10,-230,-15,-229,-220,-55,-220" moveSpeed="90" />
+<candy x="263" y="338" />
+<pipe x="147" y="228" angle="-90" isRotatable="true" />
+<star x="279" y="83" />
+<target x="152" y="54" />
+<rocket x="79" y="228" angle="-90" impulse="19" impulseFactor="0.6" isRotatable="false" />
+<star x="130" y="440" />
+<rocket x="236" y="69" angle="90" impulse="19" impulseFactor="0.6" isRotatable="false" />
+<rocket x="249" y="228" angle="90" impulse="16" impulseFactor="0.6" isRotatable="true" />
+</layer>
+</map>

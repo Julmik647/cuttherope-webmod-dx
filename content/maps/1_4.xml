@@ -1,18 +1,19 @@
 <?xml version='1.0' encoding='utf-8'?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="320" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" />
-    </layer>
-    <layer name="Objects">
-        <candy x="158" y="187" />
-        <target x="262" y="362" />
-        <grab x="161" y="315" length="93" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="289" y="186" length="105" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="162" y="57" length="93" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="33" y="186" length="105" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <star x="159" y="226" timeout="-1" />
-        <star x="32" y="312" timeout="-1" />
-        <star x="161" y="434" timeout="-1" />
-    </layer>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Bug Jupm" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<target x="82" y="426" />
+<candy x="88" y="175" />
+<ants x="52" y="339" path="220,0" moveSpeed="90" />
+<grab x="86" y="90" length="60" wheel="false" gun="false" kickable="false" kicked="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<grab x="171" y="131" length="100" wheel="false" gun="true" kickable="false" kicked="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="254" y="243" />
+<grab x="171" y="213" length="100" wheel="false" gun="true" kickable="false" kicked="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="247" y="424" timeout="18" />
+<star x="46" y="180" />
+<grab x="171" y="283" length="100" wheel="false" gun="true" kickable="false" kicked="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+</layer>
 </map>

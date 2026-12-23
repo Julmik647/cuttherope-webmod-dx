@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="RARE STRECHED ROPE LEVEL" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<grab x="120" y="158" length="60" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<candy x="119" y="309" />
+<grab x="115" y="463" length="60" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<grab x="203" y="58" length="50" wheel="false" gun="true" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="true" part="L" hidePath="false" />
+<rocket x="29" y="210" angle="-90" impulse="18" impulseFactor="0.6" time="-1" isRotatable="false" />
+<star x="29" y="121" timeout="" />
+<rocket x="28" y="309" angle="90" impulse="18" impulseFactor="0.6" time="-1" isRotatable="false" />
+<rocket x="32" y="430" angle="0" impulse="18" impulseFactor="0.6" time="-1" isRotatable="false" />
+<star x="205" y="264" timeout="" />
+<spike2 x="252" y="185" angle="90" size="4" />
+<star x="29" y="377" timeout="18" />
+<spike2 x="252" y="39" angle="90" size="2" />
+<target x="302" y="95" />
+<hand x="252" y="377" segmentsCount="1" segment1Length="60" segment1Angle="180" segment1Rotatable="true" />
+</layer>
+</map>

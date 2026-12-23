@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Bonk 1" />
+<gameDesign ropePhysicsSpeed="1" special="1" water="160" waterSpeed="0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<candy x="245" y="327" />
+<pump x="301" y="377" angle="-115" />
+<load x="36" y="348" />
+<rocket x="41" y="285" angle="-90" impulse="25" impulseFactor="0.6" time="0.5" isRotatable="true" />
+<load x="156" y="348" />
+<star x="160" y="86" />
+<target x="41" y="128" />
+<pump x="258" y="441" angle="-165" />
+<star x="161" y="424" />
+<star x="38" y="423" timeout="4.98" />
+<bouncer1 x="296" y="137" angle="-90" size="2" />
+<rocket x="158" y="287" angle="-90" impulse="25" impulseFactor="0.6" time="0.68" isRotatable="true" />
+</layer>
+</map>

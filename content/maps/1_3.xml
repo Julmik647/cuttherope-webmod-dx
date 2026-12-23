@@ -1,17 +1,19 @@
 <?xml version='1.0' encoding='utf-8'?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="640" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" twoParts="false" />
-    </layer>
-    <layer name="Objects">
-        <candy x="360" y="221" />
-        <grab x="279" y="281" length="95" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
-        <grab x="277" y="120" length="95" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
-        <target x="387" y="387" />
-        <star x="159" y="318" timeout="-1" />
-        <star x="277" y="403" timeout="-1" />
-        <star x="225" y="223" timeout="-1" />
-        <grab x="532" y="169" length="140" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
-    </layer>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="A Hand too Long" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<pipe x="240" y="262" angle="-90" isRotatable="false" />
+<hand x="159" y="129" segmentsCount="1" segment1Angle="90" segment1Length="70" segment1Rotatable="true" segment2Angle="0" segment2Length="10" segment2Rotatable="true" segment3Angle="0" segment3Length="10" segment3Rotatable="true" />
+<hand x="159" y="129" segmentsCount="1" segment1Angle="180" segment1Length="130" segment1Rotatable="true" segment2Angle="0" segment2Length="10" segment2Rotatable="true" segment3Angle="0" segment3Length="10" segment3Rotatable="true" />
+<candy x="162" y="206" />
+<star x="37" y="124" />
+<target x="250" y="410" />
+<star x="163" y="412" />
+<bubble x="161" y="411" />
+<star x="76" y="416" />
+<rocket x="80" y="399" angle="0" impulse="20" impulseFactor="0.6" isRotatable="false" />
+</layer>
 </map>

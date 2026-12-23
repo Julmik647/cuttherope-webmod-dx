@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="960" levelName="Rise Up (but not that mobile game)" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<bubble x="76" y="770" />
+<candy x="78" y="771" />
+<target x="137" y="378" />
+<grab x="222" y="770" length="125" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<grab x="76" y="845" length="50" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<bubble x="274" y="904" />
+<star x="274" y="904" />
+<spike2 x="315" y="904" angle="90" size="2" />
+<pump x="290" y="633" angle="180" />
+<spike2 x="259" y="515" angle="180" size="4" />
+<spike2 x="37" y="514" angle="180" size="3" />
+<rocket x="49" y="472" angle="0" impulse="20" impulseFactor="0.6" isRotatable="false" path="160,0" moveSpeed="95" />
+<grab x="251" y="344" length="100" wheel="false" gun="false" kickable="true" kicked="false" radius="30" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<star x="100" y="140" timeout="24" path="RC65" moveSpeed="60" />
+<star x="123" y="154" timeout="30" path="RW70" moveSpeed="50" />
+</layer>
+</map>

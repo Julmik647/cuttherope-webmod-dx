@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Totally not buggy cannon" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<ants x="8" y="339" path="200,0,260,-10,270,-60,280,-240,210,-252" moveSpeed="95" />
+<grab x="147" y="222" length="100" wheel="false" gun="false" radius="59" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<grab x="195" y="147" length="100" wheel="false" gun="false" radius="40" moveLength="-1" moveVertical="false" moveOffset="0" spider="true" part="L" hidePath="false" />
+<star x="51" y="142" path="RW30" moveSpeed="70" />
+<candy x="112" y="412" />
+<bouncer1 x="212" y="462" angle="0" size="2" />
+<bouncer1 x="10" y="425" angle="45" size="2" />
+<bouncer1 x="110" y="462" angle="0" size="2" />
+<bouncer1 x="314" y="423" angle="-45" size="2" />
+<pump x="209" y="410" angle="180" />
+<star x="284" y="373" timeout="6" />
+<star x="54" y="157" path="RC25" moveSpeed="80" />
+<target x="34" y="249" />
+</layer>
+</map>

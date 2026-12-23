@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map>
+<layer name="settings">
+<map gridSize="32" width="320" height="480" levelName="Puppet Candy" />
+<gameDesign special="1" ropePhysicsSpeed="1.0" useMobilePhysics="true" />
+</layer>
+<layer name="Objects">
+<bubble x="27" y="411" />
+<candy x="26" y="409" />
+<bouncer1 x="90" y="353" angle="0" size="1" />
+<bouncer1 x="22" y="353" angle="0" size="1" />
+<grab x="163" y="61" length="50" wheel="false" gun="true" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" part="L" hidePath="false" />
+<grab x="54" y="61" length="50" wheel="false" gun="true" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" part="L" hidePath="false" />
+<grab x="269" y="61" length="50" wheel="false" gun="true" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" part="L" hidePath="false" />
+<spike2 x="68" y="123" angle="180" size="4" />
+<spike2 x="255" y="123" angle="180" size="4" />
+<star x="54" y="179" />
+<star x="162" y="179" />
+<star x="266" y="285" />
+<rocket x="50" y="288" angle="0" impulse="40" impulseFactor="0.6" time="0.15" isRotatable="true" />
+<grab x="268" y="356" length="100" wheel="false" gun="false" radius="40" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
+<target x="265" y="428" />
+</layer>
+</map>
